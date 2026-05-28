@@ -1,0 +1,4 @@
+BigQuery_Credential.json
+.env
+__pycache__/
+*.pyc
